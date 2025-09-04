@@ -1,0 +1,34 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# PHP-related
+*.log
+*.cache
+*.tmp
+*.swp
+
+# Composer (if used later)
+vendor/
+composer.lock
+
+# RSS-Bridge (optional if this is a standalone repo)
+whitelist.default.txt
+config.default.ini.php
+cache/
+logs/
+
+# IDE/editor config
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# Environment / secrets
+.env
+.env.*
+
+# Backup files
+*~
+*.orig
